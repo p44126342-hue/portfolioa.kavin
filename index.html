@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kavin Manikandan | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:#080b14;color:white;line-height:1.7}
+:root{--cyan:#42d9d0;--muted:#a4aec2;--panel:#141d30}
+.container{width:90%;max-width:1120px;margin:auto}
+nav{position:sticky;top:0;background:#0b1020ed;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;z-index:10;border-bottom:1px solid #26314a;backdrop-filter:blur(15px)}
+.logo{font-size:25px;font-weight:800;color:var(--cyan)}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+nav a:hover{color:var(--cyan)}
+.menu{display:none;background:none;color:white;border:1px solid #555;padding:8px;border-radius:8px}
+.hero{min-height:90vh;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:65px 0}
+.eyebrow{color:var(--cyan);letter-spacing:2px;font-size:13px}
+h1{font-size:clamp(38px,6vw,65px);line-height:1.2;margin:20px 0}
+.gradient{background:linear-gradient(90deg,#a99fff,#55e4d9);background-clip:text;color:transparent}
+.hero p{color:var(--muted);margin-bottom:12px}
+.profile-container{position:relative;display:flex;align-items:center;justify-content:center}
+.photo-glow{position:absolute;width:85%;aspect-ratio:1;border-radius:50%;background:#42d9d044;filter:blur(40px)}
+.profile-photo{position:relative;width:min(340px,80vw);height:420px;object-fit:cover;object-position:center 25%;border-radius:25px;border:2px solid var(--cyan);box-shadow:0 0 35px #42d9d044}
+.photo-tag{position:absolute;bottom:15px;background:#101625ed;border:1px solid #444;padding:10px 18px;border-radius:12px;font-size:13px}
+.btn{display:inline-block;background:var(--cyan);color:#080b14;padding:12px 22px;border-radius:9px;margin:15px 8px 0 0;text-decoration:none;font-weight:700;transition:.3s}
+.btn:hover{transform:translateY(-4px);background:white}
+.socials{margin-top:22px}
+.socials a{color:var(--cyan);margin-right:18px;text-decoration:none}
+section{padding:75px 0}
+.heading{text-align:center;font-size:34px;margin-bottom:35px}
+.heading span{color:var(--cyan)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:linear-gradient(145deg,#141d30,#0e1525);padding:25px;border:1px solid #283550;border-radius:17px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--cyan)}
+.card h3{color:var(--cyan);margin-bottom:12px}
+.card p{color:var(--muted);font-size:14px}
+.about-text{max-width:850px;text-align:center;margin:auto;color:var(--muted);line-height:2}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:13px}
+.tags span{padding:10px 18px;background:#15243a;border:1px solid #34435d;border-radius:25px;color:var(--cyan)}
+.skill{margin:17px 0}
+.skill-top{display:flex;justify-content:space-between;font-size:14px;margin-bottom:7px}
+.track{height:8px;background:#283550;border-radius:20px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,#7c6cff,#42d9d0);border-radius:20px}
+.contact{text-align:center;background:#141d30;border:1px solid #283550;border-radius:20px;padding:35px}
+.contact p{color:var(--muted);margin:12px}
+.contact a{color:var(--cyan);text-decoration:none;overflow-wrap:anywhere}
+footer{text-align:center;padding:25px;color:#a4aec2;border-top:1px solid #283550;font-size:13px}
+.reveal{opacity:0;transform:translateY(25px);transition:.7s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:750px){
+ nav{flex-wrap:wrap}
+ .menu{display:block}
+ .nav-links{display:none;width:100%;flex-direction:column;gap:14px;padding-top:15px}
+ .nav-links.open{display:flex}
+ nav a{margin:0}
+ .hero{grid-template-columns:1fr;text-align:center}
+ .profile-container{grid-row:1}
+ .profile-photo{height:360px;width:270px}
+ .hero p{margin-left:auto;margin-right:auto}
+ .socials{justify-content:center}
+ section{padding:55px 0}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+ <div class="logo">KAVIN.</div>
+ <button class="menu" id="menuBtn">☰</button>
+ <div class="nav-links" id="navLinks">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+ </div>
+</nav>
+
+<!-- HOME SECTION -->
+<div class="container hero" id="home">
+
+ <div>
+  <div class="eyebrow">● AVAILABLE FOR OPPORTUNITIES</div>
+  <h1>Hi, I'm<br><span class="gradient">Kavin Manikandan</span></h1>
+  <h3>UI/UX Developer | Backend Developer</h3>
+  <p>AI Enthusiast | Web Developer | Freelancer</p>
+  <p>I create modern digital experiences through creative design, web development and innovative technology. Passionate about learning and building real-world projects.</p>
+
+  <a href="#projects" class="btn">Explore My Work ↗</a>
+  <a href="#contact" class="btn">Contact Me</a>
+
+  <div class="socials">
+   <a href="https://www.linkedin.com/in/kavin-manikandan-7784353a2/" target="_blank">LinkedIn ↗</a>
+   <a href="mailto:manikandankavin172@gmail.com">Email ↗</a>
+  </div>
+ </div>
+
+ <!-- PROFILE PHOTO CONTAINER -->
+ <div class="profile-container">
+  <div class="photo-glow"></div>
+
+  <img
+   class="profile-photo"
+   src="data:image/jpeg;base64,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"
+   alt="Kavin Manikandan">
+  <div class="photo-tag">Kavin Manikandan | Developer</div>
+ </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+ <div class="container">
+  <h2 class="heading">About <span>Me</span></h2>
+  <p class="about-text">
+   I'm Kavin Manikandan, a B.Tech Information Technology student
+   at PGP College of Engineering and Technology. I'm interested in
+   UI/UX development, backend development, web technologies and AI.
+   I enjoy creating responsive websites, learning new technologies
+   and developing practical digital solutions.
+  </p>
+ </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+ <div class="container">
+  <h2 class="heading">My <span>Skills</span></h2>
+  <div class="grid">
+   <div class="card">
+    <div class="skill">
+     <div class="skill-top"><span>UI/UX Development</span><span>Focus</span></div>
+     <div class="track"><div class="fill" style="width:88%"></div></div>
+    </div>
+    <div class="skill">
+     <div class="skill-top"><span>HTML5 & Web Development</span><span>Focus</span></div>
+     <div class="track"><div class="fill" style="width:85%"></div></div>
+    </div>
+    <div class="skill">
+     <div class="skill-top"><span>Backend Development</span><span>Focus</span></div>
+     <div class="track"><div class="fill" style="width:76%"></div></div>
+    </div>
+    <div class="skill">
+     <div class="skill-top"><span>AI Tools</span><span>Interest</span></div>
+     <div class="track"><div class="fill" style="width:72%"></div></div>
+    </div>
+   </div>
+   <div class="card">
+    <h3>Technology Toolkit</h3>
+    <div class="tags">
+     <span>HTML5</span><span>UI/UX</span><span>Web Development</span>
+     <span>Backend</span><span>AI</span><span>Freelancing</span>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+ <div class="container">
+  <h2 class="heading">My <span>Projects</span></h2>
+  <div class="grid">
+   <div class="card">
+    <h3>Freelance Projects</h3>
+    <p>Freelance-based projects focused on practical digital solutions.</p>
+   </div>
+   <div class="card">
+    <h3>Web Development</h3>
+    <p>Responsive websites with clean layouts and user-friendly interfaces.</p>
+   </div>
+   <div class="card">
+    <h3>HTML5 Projects</h3>
+    <p>Website structures and frontend interfaces using HTML5.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+ <div class="container">
+  <h2 class="heading">My <span>Education</span></h2>
+  <div class="card">
+   <h3>B.Tech Information Technology</h3>
+   <p>PGP College of Engineering and Technology</p>
+   <p>Current Year: 2026</p>
+  </div>
+ </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="experience">
+ <div class="container">
+  <h2 class="heading">Achievements & <span>Certificates</span></h2>
+  <div class="grid">
+   <div class="card">
+    <h3>Certifications</h3>
+    <p>HTML5 Certification</p>
+    <p>Google AI Certificates</p>
+   </div>
+   <div class="card">
+    <h3>Hackathons</h3>
+    <p>JJ College Hackathon</p>
+    <p>Rathinam College Hackathon</p>
+    <p>SIH 2026 Participant</p>
+   </div>
+   <div class="card">
+    <h3>Experience</h3>
+    <p>Freelance-based projects</p>
+    <p>Web development activities</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+ <div class="container">
+  <h2 class="heading">Contact <span>Me</span></h2>
+  <div class="contact">
+   <h2>Let's Work Together!</h2>
+   <p>Have a project or opportunity? Contact me.</p>
+   <p>Email:
+    <a href="mailto:manikandankavin172@gmail.com">manikandankavin172@gmail.com</a>
+   </p>
+   <p>Phone:
+    <a href="tel:8838657267">8838657267</a>
+   </p>
+   <p>LinkedIn:
+    <a href="https://www.linkedin.com/in/kavin-manikandan-7784353a2/" target="_blank">Visit My LinkedIn ↗</a>
+   </p>
+   <p>GitHub: NIL</p>
+   <a href="mailto:manikandankavin172@gmail.com" class="btn">Hire Me</a>
+  </div>
+ </div>
+</section>
+
+<footer>
+ © 2026 Kavin Manikandan | All Rights Reserved.
+</footer>
+
+<script>
+const menuBtn=document.getElementById("menuBtn");
+const navLinks=document.getElementById("navLinks");
+menuBtn.addEventListener("click",()=>navLinks.classList.toggle("open"));
+navLinks.querySelectorAll("a").forEach(a=>{
+ a.addEventListener("click",()=>navLinks.classList.remove("open"));
+});
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add("visible");
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.12});
+document.querySelectorAll("section").forEach(s=>{
+ s.classList.add("reveal");
+ observer.observe(s);
+});
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
